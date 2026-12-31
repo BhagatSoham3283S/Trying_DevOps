@@ -1,0 +1,5 @@
+[
+  { "id": "m1", "title": "The Last Deploy", "price": 180 },
+  { "id": "m2", "title": "Pod Crash at Midnight", "price": 220 },
+  { "id": "m3", "title": "Return of the Rollback", "price": 250 }
+]

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickSeat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>QuickSeat</h1>
+
+    <label>Movie <select id="movie"></select></label>
+    <p class="screen">SCREEN</p>
+    <div id="seats"></div>
+
+    <p id="total" aria-live="polite"></p>
+    <button id="book" type="button" disabled>Book seats</button>
+    <p id="message" role="status"></p>
+    <p id="server"></p>
+  </main>
+  <script src="js/booking.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

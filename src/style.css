@@ -1,0 +1,14 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; padding: 2rem 1rem; }
+main { max-width: 40rem; margin: 0 auto; }
+h1 { margin-bottom: 1rem; }
+button { font: inherit; border: 0; border-radius: 6px; padding: 0.4rem 0.8rem; background: #2563eb; color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+a { color: #93c5fd; }
+p { margin: 0.5rem 0; }
+select { font: inherit; padding: 0.4rem; border-radius: 6px; }
+.screen { text-align: center; border-top: 3px solid #94a3b8; color: #94a3b8; margin: 1.5rem 0 1rem; }
+#seats { display: grid; grid-template-columns: repeat(8, 1fr); gap: 0.4rem; }
+.seat { background: #334155; padding: 0.4rem 0; }
+.seat.picked { background: #16a34a; }
+#server { color: #94a3b8; font-size: 0.8rem; }
